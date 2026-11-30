@@ -17,6 +17,16 @@
 
 > **Note:** The course is taught in Chinese. This English README is a summary for international visitors; the notebooks, PDFs and videos are all in Chinese.
 
+## Contents
+
+- [About](#about)
+- [Course outline](#course-outline)
+- [Companion website](#companion-website)
+- [Run the notebooks](#run-the-notebooks)
+- [Repository layout](#repository-layout)
+- [Support](#support)
+- [License](#license)
+
 ## About
 
 This is a short, practical Python course for people who have never written code. It was originally a paid private course, released for free on Bilibili in September 2023. The complete Jupyter notebooks and PDF handouts are now open-sourced.
@@ -74,6 +84,16 @@ notebooks/   Jupyter notebooks + img/ (relative image assets)
 pdf/         Printable PDF handouts for all 7 lectures
 scripts/     build_pdf.py — regenerate the PDFs from the notebooks
 ```
+
+---
+
+## Support
+
+If this course helps you, please give it a star or buy the author a coffee.
+
+| WeChat | Alipay |
+|:---:|:---:|
+| <img src="screenshot/skm_wechat.png" alt="WeChat payment QR code" width="200"> | <img src="screenshot/skm_alipay.png" alt="Alipay payment QR code" width="200"> |
 
 ## License
 
